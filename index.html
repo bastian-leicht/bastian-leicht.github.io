@@ -62,6 +62,7 @@
     font-family: 'Lato', sans-serif;
     font-weight: 300;
     line-height: 1.7;
+    overflow-x: hidden;
   }
 
   /* NAV */
@@ -435,7 +436,9 @@
     footer { padding: 24px; }
     .cv-item { display: block; padding: 20px 0; }
     .cv-meta { margin-bottom: 8px; padding-top: 0; }
+    .qual-meta { white-space: normal; }
     .qual-item { flex-direction: column; gap: 4px; }
+    .cv-role, .cv-desc { overflow-wrap: break-word; word-break: break-word; }
   }
 
   /* CV TIMELINE */
