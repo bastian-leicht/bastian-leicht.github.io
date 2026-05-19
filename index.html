@@ -434,7 +434,7 @@
     .section-wrapper { padding: 50px 24px; }
     footer { padding: 24px; }
     .cv-item { grid-template-columns: 1fr; gap: 8px; }
-    .expertise-grid { grid-template-columns: 1fr; }
+    .qual-item { flex-direction: column; gap: 4px; }
   }
 
   /* CV TIMELINE */
@@ -475,31 +475,35 @@
   .cv-desc { font-size: 14px; color: var(--mid); line-height: 1.7; max-width: 560px; }
 
   /* EXPERTISE */
-  .expertise-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 20px;
+  .qual-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid var(--border);
   }
 
-  .expertise-card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 28px;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  .qual-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
   }
 
-  .expertise-icon { font-size: 26px; margin-bottom: 14px; }
-
-  .expertise-card h3 {
+  .qual-title {
     font-family: 'Playfair Display', serif;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 600;
     color: var(--dark);
-    margin-bottom: 10px;
   }
 
-  .expertise-card p { font-size: 14px; color: var(--mid); line-height: 1.7; }
+  .qual-meta {
+    font-size: 12px;
+    color: var(--light);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
 
   /* LINKEDIN BUTTON */
   .linkedin-btn {
@@ -611,38 +615,32 @@
     <div class="section-header">
       <h2>Qualifikationen</h2>
     </div>
-    <div class="expertise-grid">
-      <div class="expertise-card fade-in">
-        <div class="expertise-icon">📐</div>
-        <h3>DGQ Messtechniker</h3>
-        <p>Zertifizierter Messtechniker der Deutschen Gesellschaft für Qualität · 2018</p>
-      </div>
-      <div class="expertise-card fade-in">
-        <div class="expertise-icon">📏</div>
-        <h3>DGQ Längenprüftechnik</h3>
-        <p>Dreistufige Ausbildung in Längenprüftechnik (Stufe 1, 2 und 3) gemäß DGQ-Lehrgang.</p>
-      </div>
-      <div class="expertise-card fade-in">
-        <div class="expertise-icon">🔬</div>
-        <h3>Schichtdickenmessung</h3>
-        <p>Prüfung von Schichtdicken nach gängigen Messverfahren im industriellen Einsatz.</p>
-      </div>
-      <div class="expertise-card fade-in">
-        <div class="expertise-icon">⚙️</div>
-        <h3>IFU Umformtechnik</h3>
-        <p>Grundlagen der Umformtechnik – Schulung am Institut für Umformtechnik (IFU).</p>
-      </div>
-      <div class="expertise-card fade-in">
-        <div class="expertise-icon">💻</div>
-        <h3>CASQ-it</h3>
-        <p>CAQ-Software für Prüfplanung, Reklamationsbearbeitung und statistische Auswertung.</p>
-      </div>
-      <div class="expertise-card fade-in">
-        <div class="expertise-icon">☢️</div>
-        <h3>Strahlenschutzbeauftragter</h3>
-        <p>Bestellung zum Strahlenschutzbeauftragten gemäß § 98 StrlSchV.</p>
-      </div>
-    </div>
+    <ul class="qual-list">
+      <li class="qual-item fade-in">
+        <span class="qual-title">DGQ Messtechniker</span>
+        <span class="qual-meta">DGQ · 2018</span>
+      </li>
+      <li class="qual-item fade-in">
+        <span class="qual-title">DGQ Längenprüftechnik Stufe 1, 2 und 3</span>
+        <span class="qual-meta">DGQ-Lehrgang</span>
+      </li>
+      <li class="qual-item fade-in">
+        <span class="qual-title">Schichtdickenmessung</span>
+        <span class="qual-meta">Industrielle Messtechnik</span>
+      </li>
+      <li class="qual-item fade-in">
+        <span class="qual-title">IFU Umformtechnik</span>
+        <span class="qual-meta">Institut für Umformtechnik</span>
+      </li>
+      <li class="qual-item fade-in">
+        <span class="qual-title">CASQ-it</span>
+        <span class="qual-meta">CAQ-Software</span>
+      </li>
+      <li class="qual-item fade-in">
+        <span class="qual-title">Strahlenschutzbeauftragter</span>
+        <span class="qual-meta">§ 98 StrlSchV</span>
+      </li>
+    </ul>
   </div>
 </div>
 
