@@ -357,6 +357,13 @@
   .tipp-card h4 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.4rem; }
   .tipp-card p { font-size: 0.82rem; color: var(--ink2); line-height: 1.55; }
 
+  /* ── QUELLEN ── */
+  .ref { font-size: 0.7em; line-height: 0; }
+  .ref a { color: var(--accent); text-decoration: none; }
+  .quellen-list { padding-left: 1.25rem; font-size: 0.82rem; color: var(--ink2); }
+  .quellen-list li { margin-bottom: 0.6rem; scroll-margin-top: 72px; overflow-wrap: anywhere; }
+  .quellen-list a { color: var(--accent); }
+
   /* ── FOOTER ── */
   footer {
     border-top: 1px solid var(--border); margin-top: 3rem;
@@ -393,6 +400,7 @@
       <li><a href="#fehler">Fehler</a></li>
       <li><a href="#tool">Tool</a></li>
       <li><a href="#tipps">Tipps</a></li>
+      <li><a href="#quellen">Quellen</a></li>
     </ul>
   </div>
 </nav>
@@ -406,8 +414,8 @@
   </p>
   <div class="stats-row">
     <div class="stat-chip"><strong>4</strong><span>Quadranten</span></div>
-    <div class="stat-chip"><strong>80 %</strong><span>Zeit in Q2 = Erfolg</span></div>
-    <div class="stat-chip"><strong>23 min</strong><span>Fokusverlust je Unterbrechung</span></div>
+    <div class="stat-chip"><strong>6</strong><span>Ergänzende Methoden</span></div>
+    <div class="stat-chip"><strong>23 min</strong><span>bis zur Rückkehr zur unterbrochenen Aufgabe <sup class="ref"><a href="#q1" aria-label="Quelle 1">[1]</a></sup></span></div>
     <div class="stat-chip"><strong>7</strong><span>Klassische Fehler</span></div>
   </div>
 </div>
@@ -416,7 +424,7 @@
 <section id="matrix">
   <div class="section-label">01 — Das Fundament</div>
   <div class="section-title">Eisenhower-Matrix</div>
-  <p class="section-desc">Entwickelt von US-Präsident Dwight D. Eisenhower, populär gemacht durch Stephen Coveys „7 Wege zur Effektivität". Klicke auf einen Quadranten für Details.</p>
+  <p class="section-desc">Benannt nach US-Präsident Dwight D. Eisenhower, der 1954 in einer Rede zwischen dringend und wichtig unterschied und dabei einen ehemaligen College-Präsidenten zitierte <sup class="ref"><a href="#q2" aria-label="Quelle 2">[2]</a></sup>. Bekannt wurde die Matrix durch Stephen Coveys „7 Wege zur Effektivität". Klicke auf einen Quadranten für Details.</p>
 
   <div class="eis-intro">
     Alle eingehenden Aufgaben lassen sich nach zwei Kriterien sortieren: <strong>Wichtigkeit</strong> (Impact auf Ziele / KPIs) und <strong>Dringlichkeit</strong> (harte Deadline). Die Kombination ergibt vier Handlungsoptionen.
@@ -444,7 +452,7 @@
       <div class="quad quad-q2" onclick="toggleQuad(this)">
         <div class="quad-num">II</div>
         <h3>Planen &amp; Terminieren</h3>
-        <p>Prävention, Strategie, Weiterentwicklung, Beziehungen. Der wichtigste Quadrant — und der am meisten vernachlässigte.</p>
+        <p>Prävention, Strategie, Weiterentwicklung, Beziehungen. Der wichtigste Quadrant — und oft der am stärksten vernachlässigte.</p>
         <span class="quad-badge q2-badge">SCHEDULE IT</span>
         <div class="quad-detail">
           Typische Q2-Aufgaben: FMEA-Review, Audit-Vorbereitung, Lieferantenentwicklung, Prozessverbesserung, Schulungsplanung. Diese Aufgaben erzeugen keinen Druck — deshalb werden sie verdrängt. Feste Kalenderblöcke setzen und nicht verschieben.
@@ -481,35 +489,35 @@
 <section id="konzepte">
   <div class="section-label">02 — Erweiterte Frameworks</div>
   <div class="section-title">Verwandte Konzepte</div>
-  <p class="section-desc">Bewährte Methoden aus Wissenschaft und Praxis — als Ergänzung zur Eisenhower-Matrix.</p>
+  <p class="section-desc">Bekannte Methoden aus der Praxis — als Ergänzung zur Eisenhower-Matrix.</p>
 
   <div class="cards-grid">
     <div class="card">
       <div class="card-icon">🎯</div>
       <div class="card-title">Pareto-Prinzip</div>
-      <div class="card-sub">80/20-Regel · Vilfredo Pareto</div>
-      <div class="card-body">80 % der Ergebnisse entstehen durch 20 % der Aktivitäten. Diese 20 % identifizieren — und den Rest reduzieren oder eliminieren. Gilt für Kunden, Aufgaben, Fehlerquellen.</div>
-      <div class="card-formula">20 % Input → 80 % Output</div>
+      <div class="card-sub">80/20-Regel · Joseph M. Juran, nach Vilfredo Pareto</div>
+      <div class="card-body">Faustregel: Ein kleiner Teil der Aktivitäten bringt den Großteil der Ergebnisse, oft grob 80 zu 20. Diesen Teil identifizieren — und den Rest reduzieren oder eliminieren. Das genaue Verhältnis ist von Fall zu Fall verschieden.</div>
+      <div class="card-formula">Wenige Ursachen → Großteil der Wirkung</div>
     </div>
     <div class="card">
       <div class="card-icon">🐸</div>
       <div class="card-title">Eat the Frog</div>
-      <div class="card-sub">Mark Twain · Brian Tracy</div>
-      <div class="card-body">Die unangenehmsте, wichtigste Aufgabe des Tages zuerst erledigen. Morgens ist die Willenskraft am stärksten. Wer die schwere Aufgabe früh abschließt, hat danach freien Kopf.</div>
-      <div class="card-formula">Schwerstes zuerst → Energie für den Rest</div>
+      <div class="card-sub">Brian Tracy</div>
+      <div class="card-body">Die unangenehmste, wichtigste Aufgabe des Tages zuerst erledigen. Wer die schwere Aufgabe früh abschließt, schiebt sie nicht den ganzen Tag vor sich her. Das Froschzitat wird oft Mark Twain zugeschrieben, belegt ist das nicht <sup class="ref"><a href="#q3" aria-label="Quelle 3">[3]</a></sup>.</div>
+      <div class="card-formula">Schwerstes zuerst → Kopf frei für den Rest</div>
     </div>
     <div class="card">
       <div class="card-icon">⏱️</div>
       <div class="card-title">Parkinsons Gesetz</div>
-      <div class="card-sub">C. Northcote Parkinson · 1955</div>
-      <div class="card-body">Arbeit dehnt sich aus, um die verfügbare Zeit zu füllen. Wer drei Stunden gibt, braucht drei Stunden. Wer 45 Minuten gibt, braucht 45 Minuten. Bewusst knappe Deadlines setzen.</div>
-      <div class="card-formula">Zeit gegeben = Zeit gebraucht</div>
+      <div class="card-sub">C. Northcote Parkinson · The Economist, 1955</div>
+      <div class="card-body">Arbeit dehnt sich aus, um die verfügbare Zeit zu füllen. Ursprünglich eine Satire auf die Verwaltung, als Denkanstoß trotzdem nützlich: Bewusst knappe, aber realistische Deadlines setzen.</div>
+      <div class="card-formula">Mehr Zeit ≠ besseres Ergebnis</div>
     </div>
     <div class="card">
       <div class="card-icon">🍅</div>
       <div class="card-title">Pomodoro-Technik</div>
       <div class="card-sub">Francesco Cirillo · 1980er</div>
-      <div class="card-body">25 Min fokussiert arbeiten, 5 Min Pause. Nach 4 Runden: 20–30 Min Pause. Schützt vor Unterbrechungen, macht Fortschritt messbar, bekämpft Prokrastination.</div>
+      <div class="card-body">25 Min fokussiert arbeiten, 5 Min Pause. Nach 4 Runden: 20–30 Min Pause. Soll vor Unterbrechungen schützen, Fortschritt sichtbar machen und den Einstieg erleichtern.</div>
       <div class="card-formula">25 min Fokus + 5 min Pause × 4</div>
     </div>
     <div class="card">
@@ -533,14 +541,14 @@
 <section id="fehler">
   <div class="section-label">03 — Typische Stolperstellen</div>
   <div class="section-title">7 klassische Fehler</div>
-  <p class="section-desc">Die häufigsten Muster, die gutes Zeitmanagement untergraben — und wie man sie behebt.</p>
+  <p class="section-desc">Typische Muster, die gutes Zeitmanagement untergraben — und wie man sie behebt.</p>
 
   <div class="fehler-list">
     <div class="fehler-item">
       <div class="fehler-num">01</div>
       <div class="fehler-content">
         <h4>Dringend ≠ Wichtig verwechseln</h4>
-        <p>Der häufigste Fehler. Dringlichkeit erzeugt Stress und das Gefühl, produktiv zu sein — ist aber oft Illusion. Viele verbringen 80 % in Q1 und Q3.</p>
+        <p>Dringlichkeit erzeugt Stress und das Gefühl, produktiv zu sein — ist aber oft Illusion. So füllt sich der Tag mit Q1 und Q3.</p>
         <div class="fehler-tip">→ Vor jeder Aufgabe fragen: „Was passiert, wenn ich das nicht tue?"</div>
       </div>
     </div>
@@ -549,7 +557,7 @@
       <div class="fehler-content">
         <h4>Kein Puffer eingeplant</h4>
         <p>Ein vollgeplanter Kalender bricht beim ersten Notfall zusammen. Wer auf 100 % plant, hat 0 % Reaktionsfähigkeit.</p>
-        <div class="fehler-tip">→ Max. 60–70 % der Zeit verplanen. Rest ist Puffer — kein Luxus, sondern Pflicht.</div>
+        <div class="fehler-tip">→ Faustregel: max. 60–70 % der Zeit verplanen. Rest ist Puffer — kein Luxus, sondern Pflicht.</div>
       </div>
     </div>
     <div class="fehler-item">
@@ -564,7 +572,7 @@
       <div class="fehler-num">04</div>
       <div class="fehler-content">
         <h4>Multitasking</h4>
-        <p>Jeder Taskwechsel kostet 15–23 Minuten Wiederanlaufzeit. Wer 10× täglich wechselt, verliert bis zu 4 Stunden produktive Zeit.</p>
+        <p>Direkt nach einem Aufgabenwechsel arbeitet man langsamer und macht meist mehr Fehler <sup class="ref"><a href="#q4" aria-label="Quelle 4">[4]</a></sup>. In einer Beobachtungsstudie dauerte es im Schnitt gut 23 Minuten, bis eine unterbrochene Aufgabe wieder aufgenommen wurde. Dazwischen lagen etwa zwei andere Aufgaben <sup class="ref"><a href="#q1" aria-label="Quelle 1">[1]</a></sup>.</p>
         <div class="fehler-tip">→ Ähnliche Aufgaben bündeln (Batching). In einem Block erledigen.</div>
       </div>
     </div>
@@ -588,7 +596,7 @@
       <div class="fehler-num">07</div>
       <div class="fehler-content">
         <h4>Kein Tagesabschluss-Ritual</h4>
-        <p>Wer den Tag nicht bewusst beendet, trägt offene Aufgaben im Kopf nach Hause. Das kostet Erholung und Schlafqualität.</p>
+        <p>Wer den Tag nicht bewusst beendet, trägt offene Aufgaben leicht im Kopf nach Hause. Aufschreiben, wann, wo und wie es weitergeht, half in einer Studie beim Abschalten — vor allem Menschen, denen das sonst schwerfällt <sup class="ref"><a href="#q5" aria-label="Quelle 5">[5]</a></sup>.</p>
         <div class="fehler-tip">→ 5 Min täglich: offene Punkte notieren, morgen planen, mental abschließen.</div>
       </div>
     </div>
@@ -656,7 +664,7 @@
     </div>
     <div class="tipp-card">
       <h4>Energie-Management</h4>
-      <p>Nicht nur Zeit managen — auch Energie. Kognitive Aufgaben morgens, Routinearbeit nachmittags. Der biologische Rhythmus ist real und nutzbar.</p>
+      <p>Nicht nur Zeit managen — auch Energie. Anspruchsvolles in die eigene Hochphase legen, Routine in die Tiefphase. Wann die liegt, ist individuell, und die Studienlage zum Effekt ist gemischt <sup class="ref"><a href="#q6" aria-label="Quelle 6">[6]</a></sup>: selbst ausprobieren.</p>
     </div>
     <div class="tipp-card">
       <h4>Ablehnen ohne Verweigerung</h4>
@@ -679,6 +687,21 @@
       <p>Kleine Prozessverbesserungen kontinuierlich einbauen — das ist Q2 in Reinform. Langfristig der größte Hebel für nachhaltige Leistung.</p>
     </div>
   </div>
+</section>
+
+<!-- 06 QUELLEN -->
+<section id="quellen">
+  <div class="section-label">06 — Belege</div>
+  <div class="section-title">Quellen</div>
+  <p class="section-desc">Belegt sind die nummerierten Aussagen. Alles andere sind Methoden, Faustregeln und Erfahrungen aus der Praxis.</p>
+  <ol class="quellen-list">
+    <li id="q1">Interview mit Gloria Mark (2006): <a href="https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx" rel="noopener">Too Many Interruptions at Work?</a> Gallup Business Journal.</li>
+    <li id="q2">Quote Investigator (2014): <a href="https://quoteinvestigator.com/2014/05/09/urgent/" rel="noopener">What Is Important Is Seldom Urgent and What Is Urgent Is Seldom Important</a>.</li>
+    <li id="q3">Quote Investigator (2013): <a href="https://quoteinvestigator.com/2013/04/03/eat-frog/" rel="noopener">Eat a Live Frog Every Morning</a>.</li>
+    <li id="q4">Monsell, S. (2003): Task switching. Trends in Cognitive Sciences, 7(3), 134–140. <a href="https://doi.org/10.1016/s1364-6613(03)00028-7" rel="noopener">DOI</a></li>
+    <li id="q5">Smit, B. W. (2015): Successfully leaving work at work: The self-regulatory underpinnings of psychological detachment. Journal of Occupational and Organizational Psychology, 89(3), 493–514. <a href="https://doi.org/10.1111/joop.12137" rel="noopener">DOI</a></li>
+    <li id="q6">Chauhan et al. (2025): Chronotype and synchrony effects in human cognitive performance: A systematic review. Chronobiology International, 42(4), 463–499. <a href="https://doi.org/10.1080/07420528.2025.2490495" rel="noopener">DOI</a></li>
+  </ol>
 </section>
 
 <!-- FOOTER -->
